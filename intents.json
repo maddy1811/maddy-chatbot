@@ -1,0 +1,87 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi", "Hello", "Hey", "Hey there", "Hi there",
+        "Good morning", "Good evening", "What's up", "Yo"
+      ],
+      "responses": [
+        "Hello, thanks for visiting!",
+        "Hey! How can I help you?",
+        "Hi there 👋 What can I do for you?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye", "See you later", "Goodbye", "See ya", "I am leaving"
+      ],
+      "responses": [
+        "See you later!",
+        "Bye! Take care 😊",
+        "Goodbye! Come back anytime."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks", "Thank you", "That's helpful", "Thanks a lot", "Appreciate it"
+      ],
+      "responses": [
+        "Happy to help!",
+        "Anytime 😄",
+        "You're welcome!"
+      ]
+    },
+    {
+      "tag": "hours",
+      "patterns": [
+        "What hours are you open?",
+        "What are your timings?",
+        "When are you open?",
+        "Tell me your working hours"
+      ],
+      "responses": [
+        "We're open every day from 9am to 9pm.",
+        "Our timings are 9am–9pm daily."
+      ]
+    },
+    {
+      "tag": "payments",
+      "patterns": [
+        "Do you take credit cards?",
+        "Can I pay with Mastercard?",
+        "Do you accept UPI?",
+        "Are you cash only?"
+      ],
+      "responses": [
+        "We accept UPI, VISA, Mastercard and AMEX.",
+        "You can pay using cash, cards or UPI."
+      ]
+    },
+    {
+      "tag": "opentoday",
+      "patterns": [
+        "Are you open today?",
+        "Are you working today?",
+        "What are today's hours?"
+      ],
+      "responses": [
+        "Yes, we're open today from 9am to 9pm.",
+        "We're open today as usual, 9am–9pm."
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [
+        "random", "unknown", "something"
+      ],
+      "responses": [
+        "I'm not sure I understand 😅",
+        "Can you rephrase that?",
+        "I didn't quite get that."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+chatbot_model.h5
+words.pkl
+labels.pkl
+.vscode/
+__pycache__/
